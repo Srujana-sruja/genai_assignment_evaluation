@@ -1,0 +1,16 @@
+# Core web framework and configuration
+Flask>=3.0,<4.0
+python-dotenv>=1.0
+
+# MySQL driver
+mysql-connector-python>=8.4
+
+# Document processing (PDF and DOCX text extraction)
+pypdf>=4.0
+python-docx>=1.1
+# Optional: PyMuPDF is used automatically for PDFs if it is installed
+# PyMuPDF>=1.24
+
+# LLM API calls (Google Gemini REST API) and PDF report generation
+requests>=2.31
+reportlab>=4.0

@@ -1,0 +1,11 @@
+.env
+venv/
+__pycache__/
+*.pyc
+*.sqlite3
+uploads/*
+!uploads/.gitkeep
+!uploads/sample_student1.pdf
+!uploads/sample_student2.pdf
+reports/*
+!reports/.gitkeep
